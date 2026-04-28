@@ -17,3 +17,6 @@ describe('Mindomo Templates flow', () => {
     cy.url().should('include', '/templates/')
   })
 })
+
+
+//Test to explain
